@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225240028
+# Name:CHEVURU KOUSHIK
+# Date:01-12-2026
 
 
 # AIM:
@@ -37,7 +37,8 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
-
+## OUTPUT :
+<img width="530" height="498" alt="image" src="https://github.com/user-attachments/assets/c075b2bb-718a-40a0-8b4a-e0b9d7dfaea4" />
 
 
 
@@ -56,6 +57,8 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+## OUTPUT :
+<img width="498" height="477" alt="image" src="https://github.com/user-attachments/assets/f437936c-5bbb-447c-b541-cb91cd272079" />
 
 
 
@@ -65,6 +68,8 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+## OUTPUT :
+<img width="517" height="443" alt="image" src="https://github.com/user-attachments/assets/c32e2f1a-af27-4c2a-9822-34cd6d651ff1" />
 
 
 
@@ -76,7 +81,8 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
-
+## OUTPUT :
+<img width="482" height="257" alt="image" src="https://github.com/user-attachments/assets/a5209642-45ed-4b25-af24-8d56cbcb35f6" />
 
 
 
@@ -94,7 +100,8 @@ Activity diagrams present a number of benefits to users. Consider creating an ac
 Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
-
+## OUTPUT :
+<img width="307" height="467" alt="image" src="https://github.com/user-attachments/assets/c90e3033-924b-4477-8523-a48a2c5db45a" />
 
 
 
@@ -115,6 +122,9 @@ Represent the details of UML use cases.
 Model the logic of a sophisticated procedure, function, or operation. See how objects and components interact with each other to complete a process.
 
 Plan and understand the detailed functionality of an existing or future scenario.
+## OUTPUT :
+<img width="527" height="527" alt="image" src="https://github.com/user-attachments/assets/5814d09f-cc3a-4c6d-bad8-f1baf6c18992" />
+
 
 
 
